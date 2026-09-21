@@ -20,10 +20,6 @@ Além do código, gosto de organizar meus estudos, experimentar novas ferramenta
 
 ---
 
-## <div align="center"> 📫 Onde me encontrar  
-<div align="center"> - 📧 [seuemail@exemplo.com](mailto:seuemail@exemplo.com)  
-<div align="center"> - 💼 [LinkedIn](https://linkedin.com/in/seuusuario)  
-<div align="center"> - 🌐 [Portfólio](https://seuportfolio.com)
 
 <br>
 
@@ -50,8 +46,3 @@ Beyond coding, I enjoy organizing my studies, experimenting with new tools, and 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alb-tab&layout=compact&theme=tokyonight)
 
 ---
-
-## <div align="center">📫 Where to find me  
-<div align="center"> - 📧 [yourmail@example.com](mailto:yourmail@example.com)  
-<div align="center"> - 💼 [LinkedIn](https://linkedin.com/in/yourusername)  
-<div align="center"> - 🌐 [Portfolio](https://yourportfolio.com)
